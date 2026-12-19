@@ -32,7 +32,7 @@ You create a **Brand**, copy its **Brand Key**, install an addon for your platfo
 
 ## Addons
 
-Latest versions, refreshed automatically. Updated: 2026-12-18 21:58 UTC
+Latest versions, refreshed automatically. Updated: 2026-12-19 05:09 UTC
 
 | Platform | Repository | Latest version | Get it |
 |---|---|---|---|
